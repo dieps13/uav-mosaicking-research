@@ -1,8 +1,6 @@
 # UAV video 2D aerial mosaicking
 
-Dự án xây dựng mosaic ảnh 2D từ video UAV bằng pipeline đặc trưng cổ điển (ORB/SIFT → matching → RANSAC/homography → warp/blend). Kết quả là ảnh hiện trạng cục bộ, không phải bản đồ georeference.
-
-Môn AI2002 — nhóm 09.
+Repo tập làm research môn Computer Vision (AI2002, nhóm 09), đã kết thúc môn. Nội dung: dựng mosaic ảnh 2D từ video UAV bằng pipeline đặc trưng cổ điển (ORB/SIFT → matching → RANSAC/homography → warp/blend). Kết quả là ảnh hiện trạng cục bộ, không phải bản đồ georeference.
 
 ## Bắt đầu từ đâu
 
